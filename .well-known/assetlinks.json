@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rogerruhle.quintaduel",
+      "sha256_cert_fingerprints": ["0A:AE:5A:DA:40:C7:8B:26:69:C0:8D:34:2A:A0:96:B4:F6:84:DE:91:D9:A6:0D:15:D0:5F:40:7B:7E:1E:03:74"]
+    }
+  }
+]
